@@ -1,0 +1,10 @@
+namespace GreenPaws.Business.DTOs.FAQ;
+
+public class FaqDto
+{
+    public string Id { get; set; } = string.Empty;
+    public string Question { get; set; } = string.Empty;
+    public string Answer { get; set; } = string.Empty;
+    public string? Category { get; set; }
+    public int Order { get; set; }
+}
